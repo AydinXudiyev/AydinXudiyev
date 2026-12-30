@@ -1,14 +1,15 @@
-# 👋 Hi, I'm Aydin Khudiyev
-
+ 
 <div align="center">
+
+# 👋 Hi, I'm Aydin Khudiyev
 
 ### AI Engineer | Machine Learning Engineer | Data Science Generalist
 
 **Building intelligent systems, developing predictive models, and turning data into practical solutions.**
 
-<a href="mailto:aydinxudiyev75@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/Aydin-Xudiyev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://instagram.com/aydinxs"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aydinxudiyev75@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Aydin-Xudiyev/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aydinxs)
 
 </div>
 
@@ -36,9 +37,7 @@ I'm particularly interested in bridging the gap between research and practical a
 
 **An AI-powered platform designed to simplify document processing, automate repetitive workflows, and make business information easier to extract, review, and manage.**
 
-<a href="https://github.com/AydinXudiyev/REPLACE_WITH_REPOSITORY_NAME">
-<img src="https://img.shields.io/badge/Explore_DocAI-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore DocAI">
-</a>
+[![View Repository](https://img.shields.io/badge/Explore_DocAI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AydinXudiyev/REPLACE_WITH_REPOSITORY_NAME)
 
 **Core capabilities:**
 
@@ -55,11 +54,13 @@ I'm particularly interested in bridging the gap between research and practical a
 
 ## 🧠 Technical Skills
 
-### 🤖 Artificial Intelligence & Machine Learning
+### Artificial Intelligence & Machine Learning
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="PyTorch, TensorFlow, Scikit-learn">
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 - Supervised and Unsupervised Learning
 - Predictive Modeling and Classification
@@ -68,16 +69,14 @@ I'm particularly interested in bridging the gap between research and practical a
 - Neural Networks and Deep Learning
 - Computer Vision and NLP
 
-### 📊 Data Science & Analytics
+### Data Science & Analytics
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=numpy" alt="NumPy">
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib">
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn">
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly">
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 - Exploratory Data Analysis (EDA)
 - Statistical Analysis
@@ -85,12 +84,12 @@ I'm particularly interested in bridging the gap between research and practical a
 - Decision Modeling
 - Multi-Criteria Decision Analysis (MCDA)
 
-### ⚙️ AI Engineering & Automation
+### AI Engineering & Automation
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=fastapi,selenium,git" alt="FastAPI, Selenium, Git">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
-</p>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 - REST API Development
 - Document Processing Pipelines
@@ -98,12 +97,10 @@ I'm particularly interested in bridging the gap between research and practical a
 - Backend Development with Python
 - Model Integration and Deployment
 
-### 💻 Programming Languages
+### Programming Languages
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,ruby,julia" alt="Python, Ruby, Julia">
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
 
 ---
 
@@ -127,12 +124,14 @@ Developing automated web data collection and browser workflows using Selenium.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AydinXudiyev&show_icons=true&theme=merko&hide_border=true" alt="GitHub Statistics">
-<img width="49%" src="https://streak-stats.demolab.com/?user=AydinXudiyev&theme=merko&hide_border=true" alt="GitHub Streak">
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AydinXudiyev&theme=merko)
 
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AydinXudiyev&layout=compact&theme=merko&hide_border=true&langs_count=8" alt="Top Languages">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AydinXudiyev&show_icons=true&theme=merko&hide_border=true" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=AydinXudiyev&theme=merko&hide_border=true" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AydinXudiyev&bg_color=0D1117&color=abd200&line=abd200&point=7F3FBF&title_color=abd200&area=true&hide_border=true" alt="GitHub Activity Graph">
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AydinXudiyev&layout=compact&theme=merko&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AydinXudiyev&bg_color=0D1117&color=abd200&line=abd200&point=7F3FBF&title_color=abd200&area=true&hide_border=true)
 
 </div>
 
