@@ -101,6 +101,10 @@ I'm particularly interested in bridging the gap between research and practical a
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Julia](https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
+![R](https://shields.io)
+![Rust](https://shields.io)
+![TypeScript](https://shields.io)
+
 
 ---
 
